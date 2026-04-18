@@ -65,16 +65,7 @@ TravelMind aims to transform traditional travel search into an intelligent plann
 
 ---
 
-# Team Details
 
-| Name | Role | Email | University |
-|-----|-----|-----|-----|
-| **Vruxak Patel (Team Leader)** | Frontend Developer | 23bce252@nirmauni.ac.in | Nirma University |
-| **Hardattsinh Mangrola** | Backend Developer · ML Engineer | hardattmangrola@gmail.com | Nirma University |
-| **Shivang Pandya** | Full Stack Developer | shivangpandya6212@gmail.com | Nirma University |
-| **Bhavya Mishra** | UI/UX Designer · ML Engineer | bhavyamishra2873@gmail.com | Nirma University |
-
----
 
 #  Technology Stack
 
